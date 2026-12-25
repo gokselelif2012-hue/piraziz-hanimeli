@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".45" stop-color="#e5a72f"/><stop offset="1" stop-color="#9b5b12"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M120 10c-13 13-25 18-45 19 9 12 8 24 0 36 19-3 33 2 45 17 12-15 26-20 45-17-8-12-9-24 0-36-20-1-32-6-45-19Z" fill="none" stroke="url(#g)" stroke-width="3"/>
+<path d="M38 177c-18-27-19-61-3-91m3 91c-1-25 7-48 24-67m-24 67c17-10 28-24 34-43M202 177c18-27 19-61 3-91m-3 91c1-25-7-48-24-67m24 67c-17-10-28-24-34-43" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/>
+<path d="M65 183q55 32 110 0" fill="none" stroke="url(#g)" stroke-width="4"/>
+<path d="M90 79q30-28 60 0v42q-30 24-60 0Z" fill="#260710" stroke="url(#g)" stroke-width="3"/>
+<path d="M103 78v-9q0-10 10-10h14q10 0 10 10v9M111 59v-8m18 8v-8" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+<text x="120" y="105" text-anchor="middle" fill="url(#g)" font-family="Georgia,serif" font-size="18" font-style="italic">Piraziz</text><text x="120" y="128" text-anchor="middle" fill="url(#g)" font-family="Georgia,serif" font-size="25" font-weight="bold">Hanımeli</text>
+<path d="M75 145h90" stroke="url(#g)" stroke-width="2"/><text x="120" y="161" text-anchor="middle" fill="#ffe6a1" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">EV YAPIMI LEZZETLER</text>
+<path d="M57 202q63 20 126 0" fill="none" stroke="url(#g)" stroke-width="2"/>
+</svg>
