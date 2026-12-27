@@ -17,10 +17,10 @@ const products:Product[] = [
  {id:6,name:"Yufka",price:600,unit:"50 adet",category:"Börek & Hamur İşleri",image:"/images/yufka.png"},
  {id:7,name:"Erişte",price:400,unit:"kg",category:"Yöresel Lezzetler",image:"/images/eriste.png"},
  {id:8,name:"Tatlı & Tuzlu Kurabiye",price:650,unit:"kg",category:"Tatlılar",image:"/images/kurabiye.png"},
- {id:9,name:"Burma Tatlı",price:null,unit:"",category:"Tatlılar",image:"/images/burma-tatli.png",tag:"EL YAPIMI"},
- {id:10,name:"Bülbül Yuvası",price:null,unit:"",category:"Tatlılar",image:"/images/bulbul-yuvasi.png",tag:"EL YAPIMI"},
- {id:11,name:"Cevizli Baklava",price:null,unit:"",category:"Tatlılar",image:"/images/cevizli-baklava.png",tag:"EL YAPIMI"},
- {id:12,name:"Fındıklı Baklava",price:null,unit:"",category:"Tatlılar",image:"/images/findikli-baklava.png",tag:"EL YAPIMI"}
+ {id:9,name:"Burma Tatlı",price:2000,unit:"",category:"Tatlılar",image:"/images/burma-tatli.png",tag:"EL YAPIMI"},
+ {id:10,name:"Bülbül Yuvası",price:2000,unit:"",category:"Tatlılar",image:"/images/bulbul-yuvasi.png",tag:"EL YAPIMI"},
+ {id:11,name:"Cevizli Baklava",price:2000,unit:"",category:"Tatlılar",image:"/images/cevizli-baklava.png",tag:"EL YAPIMI"},
+ {id:12,name:"Fındıklı Baklava",price:2000,unit:"",category:"Tatlılar",image:"/images/findikli-baklava.png",tag:"EL YAPIMI"}
 ];
 
 const categories = [

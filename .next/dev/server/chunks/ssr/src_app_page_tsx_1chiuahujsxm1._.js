@@ -88,7 +88,7 @@ const products = [
     {
         id: 9,
         name: "Burma Tatlı",
-        price: null,
+        price: 2000,
         unit: "",
         category: "Tatlılar",
         image: "/images/burma-tatli.png",
@@ -97,7 +97,7 @@ const products = [
     {
         id: 10,
         name: "Bülbül Yuvası",
-        price: null,
+        price: 2000,
         unit: "",
         category: "Tatlılar",
         image: "/images/bulbul-yuvasi.png",
@@ -106,7 +106,7 @@ const products = [
     {
         id: 11,
         name: "Cevizli Baklava",
-        price: null,
+        price: 2000,
         unit: "",
         category: "Tatlılar",
         image: "/images/cevizli-baklava.png",
@@ -115,7 +115,7 @@ const products = [
     {
         id: 12,
         name: "Fındıklı Baklava",
-        price: null,
+        price: 2000,
         unit: "",
         category: "Tatlılar",
         image: "/images/findikli-baklava.png",
